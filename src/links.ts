@@ -29,6 +29,13 @@ export const SECTIONS: readonly LinkSection[] = [
         icon: 'twitch',
       },
       {
+        id: 'kick',
+        label: 'Kick',
+        handle: 'kick.com/dahdor',
+        href: 'https://kick.com/dahdor',
+        icon: 'kick',
+      },
+      {
         id: 'tiktok',
         label: 'TikTok',
         handle: '@dahdor',

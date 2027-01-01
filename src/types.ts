@@ -1,6 +1,7 @@
 export type Lang = 'en' | 'es';
 
-export type IconKey = 'youtube' | 'twitch' | 'tiktok' | 'x' | 'instagram' | 'discord' | 'rlve';
+export type IconKey =
+  'youtube' | 'twitch' | 'kick' | 'tiktok' | 'x' | 'instagram' | 'discord' | 'rlve';
 
 export type CopyKey =
   | 'title'
