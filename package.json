@@ -1,0 +1,14 @@
+{
+  "name": "dahdor.gg",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "preview": "bun scripts/preview.ts",
+    "verify": "bun fmt --check && bun lint --max-warnings=0 && bun check && bun test && bun run build"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0"
+  }
+}

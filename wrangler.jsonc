@@ -1,0 +1,22 @@
+{
+  "name": "dahdor-gg",
+  "compatibility_date": "2026-12-27",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+  },
+  "env": {
+    "staging": {
+      "name": "dahdor-gg-staging",
+      "workers_dev": false,
+      "routes": [{ "pattern": "staging.dahdor.gg", "custom_domain": true }],
+    },
+    "production": {
+      "name": "dahdor-gg",
+      "workers_dev": false,
+      "routes": [{ "pattern": "dahdor.gg", "custom_domain": true }],
+    },
+  },
+}
