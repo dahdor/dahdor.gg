@@ -143,15 +143,8 @@ body::after{
   width:76px;
   height:6px;
 }
-.hero-sub{
-  margin:11px 0 0;
-  font-size:13.5px;
-  line-height:1.45;
-  color:var(--soft);
-  letter-spacing:-.01em;
-}
 .sections{
-  margin-top:22px;
+  margin-top:24px;
   display:flex;
   flex-direction:column;
   gap:18px;
@@ -332,11 +325,8 @@ body::after{
   .hero-title{
     font-size:34px;
   }
-  .hero-sub{
-    font-size:13.5px;
-  }
   .sections{
-    margin-top:26px;
+    margin-top:28px;
     gap:22px;
   }
   .link-card{

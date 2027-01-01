@@ -6,7 +6,6 @@ export type CopyKey =
   | 'title'
   | 'description'
   | 'langLabel'
-  | 'subtitle'
   | 'sectionChannels'
   | 'sectionCommunity'
   | 'descDiscord'
