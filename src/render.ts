@@ -103,7 +103,6 @@ export function renderHtml(lang: Lang = 'en'): string {
     <header class="hero">
       <h1 class="hero-title">${escapeHtml(SITE_CONFIG.brandName)}</h1>
       ${KATANA_RULE_SVG}
-      <p class="hero-sub" data-i="subtitle">${escapeHtml(dict.subtitle)}</p>
     </header>
     <div class="sections">
 ${sectionsHtml}

@@ -66,13 +66,17 @@ describe('dahdor.gg static build', () => {
 
     const esHtml = renderHtml('es');
     expect(esHtml).toContain('<html lang="es">');
-    expect(esHtml).toContain(COPY.es.subtitle);
+    expect(esHtml).toContain(`<meta name="description" content="${COPY.es.description}">`);
     expect(esHtml).toContain(COPY.es.sectionChannels);
     expect(esHtml).toContain(COPY.es.sectionCommunity);
+    expect(html).not.toContain('hero-sub');
+    expect(esHtml).not.toContain('hero-sub');
 
     expect(appJs).toContain('dahdor-lang');
-    expect(appJs).toContain(COPY.es.subtitle);
-    expect(appJs).toContain(COPY.en.subtitle);
+    expect(appJs).toContain(COPY.es.sectionChannels);
+    expect(appJs).toContain(COPY.en.sectionChannels);
+    expect(appJs).toContain(COPY.es.descDiscord);
+    expect(appJs).toContain(COPY.en.descDiscord);
   });
 
   test('has no broken local asset references in dist/', () => {
