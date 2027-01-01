@@ -95,11 +95,9 @@ export function renderHtml(lang: Lang = 'en'): string {
       <span class="brand-sep" aria-hidden="true"></span>
       <span class="brand-wordmark">${escapeHtml(SITE_CONFIG.brandName)}</span>
     </a>
-    <nav class="nav-right" aria-label="Quick links">
-      <a class="nav-link" href="${escapeHtml(SITE_CONFIG.mcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(SITE_CONFIG.mcNavLabel)} <span aria-hidden="true">&#8599;</span></a>
-      <span class="nav-sep" aria-hidden="true"></span>
+    <div class="nav-right">
       <button type="button" class="lang-btn" id="lang-btn" aria-label="${escapeHtml(dict.langLabel)}">${GLOBE_SVG}<span id="lang-code">${lang.toUpperCase()}</span></button>
-    </nav>
+    </div>
   </header>
   <main class="hub-main">
     <header class="hero">

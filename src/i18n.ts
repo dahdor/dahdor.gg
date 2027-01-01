@@ -12,7 +12,6 @@ export const COPY: Record<Lang, CopyDict> = {
     sectionCommunity: 'Community',
     descDiscord: 'Personal server',
     descRlve: 'Community Discord',
-    descSmp: 'Minecraft server',
   },
   es: {
     title: 'dahdor — enlaces',
@@ -23,6 +22,5 @@ export const COPY: Record<Lang, CopyDict> = {
     sectionCommunity: 'Comunidad',
     descDiscord: 'Servidor personal',
     descRlve: 'Discord de la comunidad',
-    descSmp: 'Servidor de Minecraft',
   },
 };

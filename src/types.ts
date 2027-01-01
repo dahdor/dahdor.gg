@@ -1,7 +1,6 @@
 export type Lang = 'en' | 'es';
 
-export type IconKey =
-  'youtube' | 'twitch' | 'tiktok' | 'x' | 'instagram' | 'discord' | 'rlve' | 'minecraft';
+export type IconKey = 'youtube' | 'twitch' | 'tiktok' | 'x' | 'instagram' | 'discord' | 'rlve';
 
 export type CopyKey =
   | 'title'
@@ -11,8 +10,7 @@ export type CopyKey =
   | 'sectionChannels'
   | 'sectionCommunity'
   | 'descDiscord'
-  | 'descRlve'
-  | 'descSmp';
+  | 'descRlve';
 
 export type CopyDict = Record<CopyKey, string>;
 
@@ -38,6 +36,4 @@ export interface SiteConfig {
   readonly email: string;
   readonly devUrl: string;
   readonly devLabel: string;
-  readonly mcUrl: string;
-  readonly mcNavLabel: string;
 }

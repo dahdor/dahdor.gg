@@ -2,7 +2,7 @@
 
 Static link hub for `dahdor`, deployed to [dahdor.gg](https://dahdor.gg) on Cloudflare Workers Static Assets.
 
-Built with Bun 1.5 and zero runtime dependencies: TypeScript static generation, EN/ES language toggle (`dahdor-lang`), Lacquer Crimson design system matching `mc.dahdor.gg`, and strict CSP headers.
+Built with Bun 1.5 and zero runtime dependencies: TypeScript static generation, EN/ES language toggle (`dahdor-lang`), Lacquer Crimson design system, and strict CSP headers.
 
 ## Structure
 
@@ -16,7 +16,7 @@ Built with Bun 1.5 and zero runtime dependencies: TypeScript static generation, 
 
 ## Edge Redirects
 
-Short redirect paths on `dahdor.gg` (such as `/discord` and `/mods`) are managed as Cloudflare Single Redirect Rules at the zone edge. Because Cloudflare evaluates Single Redirect Rules before Custom Domain Workers, those paths resolve directly at the edge without invoking this Worker, and `wrangler.jsonc` keeps `not_found_handling: "none"`.
+Short redirect paths on `dahdor.gg` (such as `/discord`) are managed as Cloudflare Single Redirect Rules at the zone edge. Because Cloudflare evaluates Single Redirect Rules before Custom Domain Workers, those paths resolve directly at the edge without invoking this Worker, and `wrangler.jsonc` keeps `not_found_handling: "none"`.
 
 ## Development
 

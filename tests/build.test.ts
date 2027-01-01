@@ -32,12 +32,15 @@ describe('dahdor.gg static build', () => {
       'https://www.instagram.com/dahdxr/',
       'https://dahdor.gg/discord',
       'https://discord.gg/HuJZWET6HU',
-      'https://mc.dahdor.gg',
     ];
 
     for (const href of expectedHrefs) {
       expect(html).toContain(`href="${href}"`);
     }
+
+    expect(html).not.toContain('mc.dahdor.gg');
+    expect(html.toLowerCase()).not.toContain('smp');
+    expect(html.toLowerCase()).not.toContain('minecraft');
 
     const totalConfigured = SECTIONS.reduce((sum, section) => sum + section.items.length, 0);
     expect(totalConfigured).toBe(expectedHrefs.length);

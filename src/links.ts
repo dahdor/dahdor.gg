@@ -7,8 +7,6 @@ export const SITE_CONFIG: SiteConfig = {
   email: 'hi@dahdor.gg',
   devUrl: 'https://dahdor.dev',
   devLabel: 'dahdor.dev',
-  mcUrl: 'https://mc.dahdor.gg',
-  mcNavLabel: 'mc',
 };
 
 export const SECTIONS: readonly LinkSection[] = [
@@ -72,14 +70,6 @@ export const SECTIONS: readonly LinkSection[] = [
         href: 'https://discord.gg/HuJZWET6HU',
         icon: 'rlve',
         noteKey: 'descRlve',
-      },
-      {
-        id: 'smp',
-        label: 'dahdor SMP',
-        handle: 'mc.dahdor.gg',
-        href: 'https://mc.dahdor.gg',
-        icon: 'minecraft',
-        noteKey: 'descSmp',
       },
     ],
   },
