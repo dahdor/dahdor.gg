@@ -27,6 +27,7 @@ describe('dahdor.gg static build', () => {
     const expectedHrefs = [
       'https://www.youtube.com/@dahdor',
       'https://www.twitch.tv/dahdor',
+      'https://kick.com/dahdor',
       'https://www.tiktok.com/@dahdor',
       'https://x.com/dahdxr',
       'https://www.instagram.com/dahdxr/',
